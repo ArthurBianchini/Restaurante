@@ -1,6 +1,8 @@
 from modelos.restaurantes import Restaurante
 from modelos.avaliacao import Avaliacao
 from modelos.cardapio.item_cardapio import ItemCardapio
+from modelos.cardapio.prato import Prato
+from modelos.cardapio.bebida import Bebida
 from modelos.usuario import Usuario
 
 while True:

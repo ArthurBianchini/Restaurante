@@ -1,6 +1,6 @@
 class ItemCardapio:
 
-    pratos = []
+    cardapio = []
 
     def __init__(self, nome, preco):
         self.nome = nome
