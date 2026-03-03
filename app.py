@@ -112,14 +112,18 @@ while True:
                     input('Pressione Enter para continuar.\n')
 
                 elif adicionar == '2':
-                    adicionar_prato = input('Digite o nome do prato: ')
-                    ItemCardapio(adicionar_prato)
+                    nome_prato = input('Digite o nome do prato: ')
+                    preco_prato = input('Digite o preço do prato: ')
+                    descricao_prato = input('Digite a descrição do prato: ')
+                    ItemCardapio(nome_prato, preco_prato, descricao_prato)
                     print('\nPrato adicionado com sucesso!\n')
                     input('Pressione Enter para continuar.\n')
 
                 elif adicionar == '3':
                     adicionar_bebida = input('Digite o nome da bebida: ')
-                    ItemCardapio(adicionar_bebida)
+                    preco_bebida = input('Digite o preço da bebida: ')
+                    descricao_bebida = input('Digite a descrição da bebida: ')
+                    ItemCardapio(adicionar_bebida, preco_bebida, descricao_bebida)
                     print('\nBebida adicionada com sucesso!\n')
                     input('Pressione Enter para continuar.\n')
 
